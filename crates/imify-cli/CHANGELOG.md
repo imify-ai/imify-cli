@@ -7,6 +7,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.5.2](https://github.com/imify-ai/imify-cli/compare/v0.5.1...v0.5.2) - 2026-12-07
+
+### Other
+
+- bump jsonschema from 0.59.0 to 0.60.2 ([#117](https://github.com/imify-ai/imify-cli/pull/117))
+- bump the cargo group with 9 updates ([#130](https://github.com/imify-ai/imify-cli/pull/130))
+
 ## [0.5.1](https://github.com/imify-ai/imify-cli/compare/v0.5.0...v0.5.1) - 2026-11-20
 
 The v0.5.0 release stopped before it built any archives, so 0.5.1 is the first release with the changes of 0.5.0.
