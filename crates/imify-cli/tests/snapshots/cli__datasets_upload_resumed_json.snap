@@ -3,7 +3,7 @@ source: crates/imify-cli/tests/cli.rs
 expression: text(&output.stdout)
 ---
 {"errors":0,"findings":[],"type":"validated","warnings":0}
-{"bytes":8338,"files":6,"skipped":[],"skipped_entries":[],"type":"planned"}
-{"bytes_done":8338,"files_done":6,"session_id":"3f2c9a","type":"session_resumed"}
+{"bytes":8319,"files":6,"skipped":[],"skipped_entries":[],"type":"planned"}
+{"bytes_done":8319,"files_done":6,"session_id":"3f2c9a","type":"session_resumed"}
 {"type":"completing"}
-{"bytes":8338,"dataset_id":"d-41","dry_run":false,"episodes":2,"files":6,"format":"v3","fps":30,"labels":{},"name":"pick-cube","operator":"user-1234","resumed":true,"robot":null,"robot_type":"so100","session_id":"3f2c9a","site":null,"start_time":null,"status":"ready","task":"Pick up the red cube","type":"result"}
+{"bytes":8319,"dataset_id":"d-41","dry_run":false,"episodes":2,"files":6,"format":"v3","fps":30,"labels":{},"name":"pick-cube","operator":"user-1234","resumed":true,"robot":null,"robot_type":"so100","session_id":"3f2c9a","site":null,"start_time":null,"status":"ready","task":"Pick up the red cube","type":"result"}
